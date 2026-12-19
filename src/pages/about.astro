@@ -1,0 +1,12 @@
+---
+import Site from '../layouts/Site.astro';
+
+const description = 'I’m Amay Babel. I’m interested in GPU programming, graphics, and how people interact with computers.';
+---
+<Site title="About" description={description}>
+  <header class="page-heading">
+    <h1>About</h1>
+    <p class="lede">{description}</p>
+  </header>
+  <p>Find my code and projects on <a href="https://github.com/amaybabel">GitHub</a>.</p>
+</Site>

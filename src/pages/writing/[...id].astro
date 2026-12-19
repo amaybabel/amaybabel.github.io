@@ -1,0 +1,29 @@
+---
+import { render } from 'astro:content';
+import Site from '../../layouts/Site.astro';
+import { formatPostDate, publishedPosts } from '../../posts';
+import type { InferGetStaticPropsType } from 'astro';
+
+export async function getStaticPaths() {
+  return (await publishedPosts()).map((post) => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { post } = Astro.props;
+const { Content } = await render(post);
+const { title, description, date } = post.data;
+---
+<Site title={title} description={description} published={date}>
+  <article>
+    <header class="page-heading">
+      <a class="back-link" href="/writing/"><span aria-hidden="true">←</span> Writing</a>
+      <h1>{title}</h1>
+      <p class="lede">{description}</p>
+      <time datetime={date.toISOString().slice(0, 10)}>{formatPostDate(date)}</time>
+    </header>
+    <div class="prose"><Content /></div>
+  </article>
+</Site>

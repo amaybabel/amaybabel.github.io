@@ -1,0 +1,21 @@
+---
+import PostList from '../components/PostList.astro';
+import Site from '../layouts/Site.astro';
+import { publishedPosts } from '../posts';
+
+const description = 'I write about what I’m building and learning in AI, graphics, and human–computer interfaces.';
+const posts = (await publishedPosts()).slice(0, 3);
+---
+<Site description={description}>
+  <section class="hero">
+    <h1>Amay Babel</h1>
+    <p class="lede">{description}</p>
+  </section>
+  <section aria-labelledby="recent-writing" class="home-writing">
+    <div class="section-heading">
+      <h2 id="recent-writing">Recent writing</h2>
+      <a href="/writing/">All writing <span aria-hidden="true">→</span></a>
+    </div>
+    <PostList posts={posts} />
+  </section>
+</Site>

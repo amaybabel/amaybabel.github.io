@@ -1,0 +1,29 @@
+---
+import Site from '../layouts/Site.astro';
+
+const projects = [
+  {
+    title: 'Research Marker',
+    description: 'An open-source platform for annotating and organizing research papers.',
+    url: 'https://github.com/amaybabel/Research-Marker-OS',
+  },
+  {
+    title: 'Carbon dividends and financial security',
+    description: 'Code for a paper exploring how carbon dividends affect financial security using machine learning and metaheuristic search.',
+    url: 'https://github.com/amaybabel/The-effect-of-carbon-dividends-on-financial-security-using-machine-learning-and-metaheuristic-search',
+  },
+];
+---
+<Site title="Projects" description="Open-source projects and research code by Amay Babel.">
+  <header class="page-heading">
+    <h1>Projects</h1>
+  </header>
+  <ul class="entries">
+    {projects.map(({ title, description, url }) => (
+      <li>
+        <a class="entry-title" href={url}>{title} <span aria-hidden="true">↗</span></a>
+        <p>{description}</p>
+      </li>
+    ))}
+  </ul>
+</Site>

@@ -1,0 +1,17 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatPostDate, postHref } from '../posts';
+
+const { posts } = Astro.props as { posts: CollectionEntry<'posts'>[] };
+---
+{posts.length ? (
+  <ul class="entries">
+    {posts.map(({ id, data }) => (
+      <li>
+        <a class="entry-title" href={postHref(id)}>{data.title}</a>
+        <time datetime={data.date.toISOString().slice(0, 10)}>{formatPostDate(data.date)}</time>
+        <p>{data.description}</p>
+      </li>
+    ))}
+  </ul>
+) : <p class="empty">The first post is on its way. <a href="/rss.xml">Follow via RSS</a>.</p>}

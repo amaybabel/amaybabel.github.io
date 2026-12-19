@@ -36,8 +36,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 
-.site-header nav { padding-block: 1.35rem; }
-
+.site-header-inner,
 .site-footer-inner {
   display: flex;
   align-items: baseline;
@@ -46,6 +45,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   gap: 0.75rem 1.5rem;
 }
 
+.site-header-inner { padding-block: 1.35rem; }
+
 .entry-title {
   font-family: var(--display);
   color: var(--ink);
@@ -53,11 +54,23 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; }
 nav, .site-footer { font-size: 0.875rem; }
+.site-header nav { margin-inline-start: auto; font-size: 1rem; }
 .site-header a { text-decoration: none; color: var(--muted); }
 .site-header a:hover, .site-header a[aria-current] { color: var(--ink); text-decoration: underline; }
+.site-header .brand { color: var(--ink); font: bold 1.25rem/1.2 var(--display); }
 
 main { flex: 1; padding-bottom: 5rem; }
 .page-heading { margin-block: clamp(3rem, 9vw, 5rem) 2rem; }
+.section-heading { margin-block-start: clamp(1.25rem, 4vw, 2rem); }
+
+.intro-quote {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: clamp(1.25rem, 4vw, 1.85rem);
+  line-height: 1.45;
+}
+
+.posts-empty { margin: 0; color: var(--muted); }
 
 h1, h2, h3 { font-family: var(--display); line-height: 1.12; font-weight: normal; }
 

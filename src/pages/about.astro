@@ -2,7 +2,25 @@
 import Site from '../layouts/Site.astro';
 ---
 <Site title="About" description="About Amay Babel.">
-  <header class="page-heading">
+  <header class="page-heading section-heading">
+    <p class="intro-quote">reality is boring, let's build something better</p>
     <h1>About</h1>
   </header>
+  <div class="about-copy">
+    <p>Hi! I'm Amay, an electrical and computer engineering student at UT Austin and co-founder of <a href="https://tutoro.app/">Tutoro</a>.</p>
+    <p>I'm interested in human augmentation and creating experiences that surpass the limitations of physical reality. Right now, that looks like working on BCIs, VR, and computer graphics.</p>
+    <p>This is a place for me to write about what I'm doing/find interesting in the world. Ideally everything I write should be easy to understand and as free of jargon and slop as possible.</p>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact:</h2>
+      <p>Please feel free to reach out about anything, technical or otherwise. Always happy to chat.</p>
+      <ul>
+        <li>email - <a href="mailto:amaybblog@gmail.com">amaybblog@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/amay-babel/">linkedin</a> (only check sporadically)</li>
+      </ul>
+    </section>
+  </div>
 </Site>
+
+<style>
+  .about-copy { font-size: 1.125rem; }
+</style>

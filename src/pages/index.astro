@@ -6,8 +6,9 @@ import { publishedPosts } from '../posts';
 const posts = await publishedPosts();
 ---
 <Site title="Posts" description="Posts by Amay Babel.">
-  <header class="page-heading">
+  <header class="page-heading section-heading">
+    <p class="intro-quote">reality is boring, let's build something better</p>
     <h1>Posts</h1>
   </header>
-  <PostList posts={posts} />
+  {posts.length ? <PostList posts={posts} /> : <p class="posts-empty">posts coming soon</p>}
 </Site>

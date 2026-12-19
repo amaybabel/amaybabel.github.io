@@ -39,10 +39,13 @@ const postsCurrent = path === '/' ? 'page' : path.startsWith('/posts/') ? 'locat
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <nav class="frame" aria-label="Main navigation">
-        <a href="/" aria-current={postsCurrent}>Posts</a>
-        <a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>About</a>
-      </nav>
+      <div class="frame site-header-inner">
+        <a class="brand" href="/">Amay Babel</a>
+        <nav aria-label="Main navigation">
+          <a href="/" aria-current={postsCurrent}>Posts</a>
+          <a href="/about/" aria-current={path === '/about/' ? 'page' : undefined}>About</a>
+        </nav>
+      </div>
     </header>
     <main class="frame" id="main">
       <slot />

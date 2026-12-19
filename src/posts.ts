@@ -6,7 +6,7 @@ export async function publishedPosts() {
 }
 
 export function postHref(id: string) {
-  return `/writing/${id}/`;
+  return `/posts/${id}/`;
 }
 
 export function formatPostDate(date: Date) {

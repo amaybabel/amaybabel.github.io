@@ -4,7 +4,7 @@ import { postHref, publishedPosts } from '../posts';
 
 export const GET: APIRoute = async ({ site }) => rss({
   title: 'Amay Babel',
-  description: 'Notes on AI, graphics, and human–computer interfaces.',
+  description: 'Writing by Amay Babel.',
   site: site!,
   items: (await publishedPosts()).map(({ id, data }) => ({
     title: data.title,

@@ -2,6 +2,7 @@ node_modules/
 dist/
 .astro/
 .env*
+/README.private.md
 .aws/
 .agents/
 .codex/

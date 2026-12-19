@@ -3,13 +3,12 @@ import PostList from '../components/PostList.astro';
 import Site from '../layouts/Site.astro';
 import { publishedPosts } from '../posts';
 
-const description = 'I write about what I’m building and learning in AI, graphics, and human–computer interfaces.';
+const description = 'Amay Babel’s personal site.';
 const posts = (await publishedPosts()).slice(0, 3);
 ---
 <Site description={description}>
   <section class="hero">
     <h1>Amay Babel</h1>
-    <p class="lede">{description}</p>
   </section>
   <section aria-labelledby="recent-writing" class="home-writing">
     <div class="section-heading">

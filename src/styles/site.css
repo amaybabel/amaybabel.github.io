@@ -55,7 +55,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .brand { font-size: 1.25rem; font-weight: bold; text-decoration: none; }
 
-nav, .site-footer div { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; }
 nav, .site-footer { font-size: 0.875rem; }
 nav a { text-decoration: none; color: var(--muted); }
 nav a:hover, nav a[aria-current] { color: var(--ink); text-decoration: underline; }
@@ -90,9 +90,9 @@ time { color: var(--muted); }
 .page-heading time { display: block; margin-top: 1rem; }
 
 .entries { margin: 0; padding: 0; list-style: none; }
-.entries li, .empty { border-top: 1px solid var(--line); padding-block: 1.15rem; }
-
 .entries li {
+  border-top: 1px solid var(--line);
+  padding-block: 1.15rem;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 0.3rem 1rem;
@@ -101,7 +101,6 @@ time { color: var(--muted); }
 
 .entry-title { font-size: 1.45rem; line-height: 1.25; text-decoration-color: var(--line); }
 .entries p { grid-column: 1 / -1; margin: 0; color: var(--muted); }
-.empty { margin: 0; color: var(--muted); }
 
 .prose { max-width: 68ch; overflow-wrap: anywhere; }
 .prose h2 { font-size: 2rem; margin-top: 2em; }

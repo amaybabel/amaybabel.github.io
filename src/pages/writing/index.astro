@@ -4,12 +4,11 @@ import Site from '../../layouts/Site.astro';
 import { publishedPosts } from '../../posts';
 
 const posts = await publishedPosts();
-const description = 'Notes on AI, graphics, and human–computer interfaces.';
+const description = 'Writing by Amay Babel.';
 ---
 <Site title="Writing" description={description}>
   <header class="page-heading">
     <h1>Writing</h1>
-    <p class="lede">{description}</p>
   </header>
   <PostList posts={posts} />
 </Site>

@@ -4,7 +4,7 @@ import { formatPostDate, postHref } from '../posts';
 
 const { posts } = Astro.props as { posts: CollectionEntry<'posts'>[] };
 ---
-{posts.length ? (
+{posts.length > 0 && (
   <ul class="entries">
     {posts.map(({ id, data }) => (
       <li>
@@ -14,4 +14,4 @@ const { posts } = Astro.props as { posts: CollectionEntry<'posts'>[] };
       </li>
     ))}
   </ul>
-) : <p class="empty">The first post is on its way. <a href="/rss.xml">Follow via RSS</a>.</p>}
+)}

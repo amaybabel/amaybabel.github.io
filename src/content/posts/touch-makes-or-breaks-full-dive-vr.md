@@ -1,6 +1,6 @@
 ---
 title: "\"Touch\" makes or breaks full-dive VR"
-description: "Why I stopped working on vision and started working on touch."
+description: "Some thoughts on full-dive VR and what I'm working on next."
 date: 2026-12-30
 draft: false
 ---
@@ -19,6 +19,6 @@ Touch, on the other hand, has no equivalent of the headset. The closest thing is
 
 The obvious tradeoff is safety. Brain surgery is a big ask, and nobody should get it just to play video games right now. But the first people this helps won't be gamers. They'll be people who are paralyzed or have lost feeling in part of their body, and for them, getting touch back could easily be worth it. Understanding touch is also quite important for humanoid robots, so there definitely could be some ripple effects from field to field.
 
-So that's why I'm working on touch. Artificial vision already has the funding and the brains behind it to succeed. I don't think touch has nearly as much, and I think that cracking that problem is going to have a domino effect on a lot of other human-enhancement technology. 
+So that's why I'm working on touch. Artificial vision already has the funding and the brains behind it to succeed. I don't think touch has nearly as much, and I think that cracking that problem is going to have a domino effect on a lot of other human-augmentation tech.
 
 Lots of stuff to come from me in the future about this so be on the lookout.

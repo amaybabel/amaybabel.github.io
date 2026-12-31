@@ -106,7 +106,7 @@ time { color: var(--muted); }
 .entry-title { font-size: 1.45rem; line-height: 1.25; text-decoration-color: var(--line); }
 .entries p { grid-column: 1 / -1; margin: 0; color: var(--muted); }
 
-.prose { max-width: 68ch; overflow-wrap: anywhere; }
+.prose { font-size: 1.125rem; max-width: 68ch; overflow-wrap: anywhere; }
 .prose h2 { font-size: 2rem; margin-top: 2em; }
 .prose img { max-width: 100%; height: auto; }
 .prose pre { overflow-x: auto; padding: 1rem; border-radius: 0.35rem; }
@@ -125,7 +125,7 @@ time { color: var(--muted); }
   color: var(--muted);
 }
 
-html { scroll-padding-bottom: 5rem; }
+html { font-size: 112.5%; scroll-padding-bottom: 5rem; }
 
 .skip {
   position: absolute;

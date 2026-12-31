@@ -3,6 +3,8 @@ dist/
 .astro/
 .env*
 /README.private.md
+/my_notes/
+/post-notes/
 .aws/
 .agents/
 .codex/

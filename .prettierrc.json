@@ -1,0 +1,9 @@
+{
+  "tabWidth": 4,
+  "overrides": [
+    {
+      "files": "*.astro",
+      "options": { "printWidth": 1000 }
+    }
+  ]
+}
